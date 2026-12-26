@@ -26,6 +26,6 @@
 
 <br />
 
-<sub><a href="https://github.com/monikalnbo?tab=repositories">repos (33)</a> &nbsp;·&nbsp; <a href="https://github.com/monikalnbo/lnbo-blog">blog</a></sub>
+<sub><a href="https://github.com/monikalnbo?tab=repositories">repos (33)</a> &nbsp;·&nbsp; <a href="https://monikalnbo.github.io">blog</a></sub>
 
 </div>
