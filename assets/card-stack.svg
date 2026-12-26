@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390">
+  <defs>
+    <filter id="sh-0" x="-15%" y="-15%" width="135%" height="145%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#1d1d1f" flood-opacity="0.12"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1d1d1f" flood-opacity="0.06"/>
+    </filter>
+    <filter id="sh-back" x="-15%" y="-15%" width="135%" height="145%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1d1d1f" flood-opacity="0.07"/>
+    </filter>
+
+    <!-- 5 physical project cards (w=520, h=276, origin 0,0) -->
+    <g id="card-0">
+      <rect width="520" height="276" rx="22" fill="#ffffff" stroke="#e5e5ea" stroke-width="1.2"/>
+      <circle cx="482" cy="38" r="5" fill="#d97706" opacity="0.85"/>
+      <text x="38" y="54" class="sf mut" font-size="13" font-weight="500">01 / 05</text>
+      <text x="38" y="132" class="sf ink" font-size="42" font-weight="700" letter-spacing="-1.4">galengine</text>
+      <text x="38" y="170" class="sf sub" font-size="15.5">数据驱动的视觉小说引擎，换游戏只换 data 目录</text>
+      <line x1="38" y1="214" x2="482" y2="214" stroke="#f0f0f5" stroke-width="1"/>
+      <text x="38" y="243" class="sf mut" font-size="13">Rust · SDL2</text>
+      <text x="482" y="243" text-anchor="end" class="sf mut" font-size="13">~1.4 MB · MIT</text>
+    </g>
+
+    <g id="card-1">
+      <rect width="520" height="276" rx="22" fill="#f5f5f7" stroke="#e2e2e7" stroke-width="1.2"/>
+      <circle cx="482" cy="38" r="5" fill="#0071e3" opacity="0.85"/>
+      <text x="38" y="54" class="sf mut" font-size="13" font-weight="500">02 / 05</text>
+      <text x="38" y="132" class="sf ink" font-size="40" font-weight="700" letter-spacing="-1.3">awesome-blood</text>
+      <text x="38" y="170" class="sf sub" font-size="15.5">Blood 生态索引与配套工具 · pip / kit / net / graphics / agent</text>
+      <line x1="38" y1="214" x2="482" y2="214" stroke="#e5e5ea" stroke-width="1"/>
+      <text x="38" y="243" class="sf mut" font-size="13">Blood · Python</text>
+      <text x="482" y="243" text-anchor="end" class="sf mut" font-size="13">6 repositories</text>
+    </g>
+
+    <g id="card-2">
+      <rect width="520" height="276" rx="22" fill="#1d1d1f" stroke="#2c2c2e" stroke-width="1.2"/>
+      <circle cx="482" cy="38" r="5" fill="#34c759" opacity="0.9"/>
+      <text x="38" y="54" class="sf dk-mut" font-size="13" font-weight="500">03 / 05</text>
+      <text x="38" y="132" class="sf dk-ink" font-size="42" font-weight="700" letter-spacing="-1.4">stratacam</text>
+      <text x="38" y="170" class="sf dk-sub" font-size="15.5">类 PSD 分层视频合成与虚拟相机引擎</text>
+      <line x1="38" y1="214" x2="482" y2="214" stroke="#3a3a3c" stroke-width="1"/>
+      <text x="38" y="243" class="sf dk-mut" font-size="13">Python</text>
+      <text x="482" y="243" text-anchor="end" class="sf dk-mut" font-size="13">Layered Video</text>
+    </g>
+
+    <g id="card-3">
+      <rect width="520" height="276" rx="22" fill="#f7f6f2" stroke="#e6e3da" stroke-width="1.2"/>
+      <circle cx="482" cy="38" r="5" fill="#5e5ce6" opacity="0.85"/>
+      <text x="38" y="54" class="sf mut" font-size="13" font-weight="500">04 / 05</text>
+      <text x="38" y="132" class="sf ink" font-size="38" font-weight="700" letter-spacing="-1.2">c-library-system</text>
+      <text x="38" y="170" class="sf sub" font-size="15.5">DDD 分层图书管理，SQLite，零自定义 .h 头文件</text>
+      <line x1="38" y1="214" x2="482" y2="214" stroke="#e6e3da" stroke-width="1"/>
+      <text x="38" y="243" class="sf mut" font-size="13">C23 · SQLite</text>
+      <text x="482" y="243" text-anchor="end" class="sf mut" font-size="13">CLI + Win32 GUI</text>
+    </g>
+
+    <g id="card-4">
+      <rect width="520" height="276" rx="22" fill="#f1f4f8" stroke="#dfe5ee" stroke-width="1.2"/>
+      <circle cx="482" cy="38" r="5" fill="#248a3d" opacity="0.85"/>
+      <text x="38" y="54" class="sf mut" font-size="13" font-weight="500">05 / 05</text>
+      <text x="38" y="132" class="sf ink" font-size="42" font-weight="700" letter-spacing="-1.4">table-recon</text>
+      <text x="38" y="170" class="sf sub" font-size="15.5">双表核对工具箱：CLI、Web GUI 与 MCP 服务</text>
+      <line x1="38" y1="214" x2="482" y2="214" stroke="#dce2ec" stroke-width="1"/>
+      <text x="38" y="243" class="sf mut" font-size="13">MCP · Python</text>
+      <text x="482" y="243" text-anchor="end" class="sf mut" font-size="13">Agent Tooling</text>
+    </g>
+  </defs>
+
+  <style>
+    .sf { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif; }
+    .ink { fill: #1d1d1f; }
+    .sub { fill: #515154; }
+    .mut { fill: #86868b; }
+    .dk-ink { fill: #f5f5f7; }
+    .dk-sub { fill: #aeaeb2; }
+    .dk-mut { fill: #8e8e93; }
+
+    /* Total cycle: 15s (5 slides x 3s each) */
+    /* Inside each 3s slide window: 0..2.15s hold, 2.15..3.0s transition */
+    .stage { visibility: hidden; }
+    .stage-0 { animation: show0 15s linear infinite; }
+    .stage-1 { animation: show1 15s linear infinite; }
+    .stage-2 { animation: show2 15s linear infinite; }
+    .stage-3 { animation: show3 15s linear infinite; }
+    .stage-4 { animation: show4 15s linear infinite; }
+
+    @keyframes show0 { 0%, 19.99% { visibility: visible; } 20%, 100% { visibility: hidden; } }
+    @keyframes show1 { 0%, 19.99% { visibility: hidden; } 20%, 39.99% { visibility: visible; } 40%, 100% { visibility: hidden; } }
+    @keyframes show2 { 0%, 39.99% { visibility: hidden; } 40%, 59.99% { visibility: visible; } 60%, 100% { visibility: hidden; } }
+    @keyframes show3 { 0%, 59.99% { visibility: hidden; } 60%, 79.99% { visibility: visible; } 80%, 100% { visibility: hidden; } }
+    @keyframes show4 { 0%, 79.99% { visibility: hidden; } 80%, 100% { visibility: visible; } }
+
+    /* Per-slot choreography (3s window synced per stage via animation-delay) */
+    .slot { transform-origin: 260px 138px; }
+    .s0 { animation: m0 3s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .s1 { animation: m1 3s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .s2 { animation: m2 3s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .s3 { animation: m3 3s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .s4 { animation: m4 3s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+
+    .d0 { animation-delay: 0s; }
+    .d1 { animation-delay: 3s; }
+    .d2 { animation-delay: 6s; }
+    .d3 { animation-delay: 9s; }
+    .d4 { animation-delay: 12s; }
+
+    /* Slot positions: S0(front) -> exit left; S1->S0; S2->S1; S3->S2; S4 fade-in->S3 */
+    @keyframes m0 {
+      0%, 72% { transform: translate(112px, 60px) scale(1) rotate(0deg); opacity: 1; }
+      99%, 100% { transform: translate(-80px, 84px) scale(0.93) rotate(-4deg); opacity: 0; }
+    }
+    @keyframes m1 {
+      0%, 72% { transform: translate(158px, 47px) scale(0.945); opacity: 0.96; }
+      99%, 100% { transform: translate(112px, 60px) scale(1); opacity: 1; }
+    }
+    @keyframes m2 {
+      0%, 72% { transform: translate(200px, 35px) scale(0.89); opacity: 0.86; }
+      99%, 100% { transform: translate(158px, 47px) scale(0.945); opacity: 0.96; }
+    }
+    @keyframes m3 {
+      0%, 72% { transform: translate(238px, 24px) scale(0.835); opacity: 0.72; }
+      99%, 100% { transform: translate(200px, 35px) scale(0.89); opacity: 0.86; }
+    }
+    @keyframes m4 {
+      0% { transform: translate(270px, 14px) scale(0.785); opacity: 0; }
+      14%, 72% { transform: translate(270px, 14px) scale(0.785); opacity: 0.56; }
+      99%, 100% { transform: translate(238px, 24px) scale(0.835); opacity: 0.72; }
+    }
+
+    /* Minimal Apple pagination dots */
+    .dot { fill: #d2d2d7; }
+    .dot-0 { animation: dot0 15s linear infinite; }
+    .dot-1 { animation: dot1 15s linear infinite; }
+    .dot-2 { animation: dot2 15s linear infinite; }
+    .dot-3 { animation: dot3 15s linear infinite; }
+    .dot-4 { animation: dot4 15s linear infinite; }
+    @keyframes dot0 { 0%, 19% { fill: #1d1d1f; } 20%, 100% { fill: #d2d2d7; } }
+    @keyframes dot1 { 0%, 19% { fill: #d2d2d7; } 20%, 39% { fill: #1d1d1f; } 40%, 100% { fill: #d2d2d7; } }
+    @keyframes dot2 { 0%, 39% { fill: #d2d2d7; } 40%, 59% { fill: #1d1d1f; } 60%, 100% { fill: #d2d2d7; } }
+    @keyframes dot3 { 0%, 59% { fill: #d2d2d7; } 60%, 79% { fill: #1d1d1f; } 80%, 100% { fill: #d2d2d7; } }
+    @keyframes dot4 { 0%, 79% { fill: #d2d2d7; } 80%, 100% { fill: #1d1d1f; } }
+  </style>
+
+  <!-- Pure white canvas -->
+  <rect x="0" y="0" width="880" height="390" fill="#ffffff"/>
+
+  <!-- Stage 0: card-0 front -->
+  <g class="stage stage-0">
+    <g class="slot s4 d0" filter="url(#sh-back)"><use href="#card-4"/></g>
+    <g class="slot s3 d0" filter="url(#sh-back)"><use href="#card-3"/></g>
+    <g class="slot s2 d0" filter="url(#sh-back)"><use href="#card-2"/></g>
+    <g class="slot s1 d0" filter="url(#sh-back)"><use href="#card-1"/></g>
+    <g class="slot s0 d0" filter="url(#sh-0)"><use href="#card-0"/></g>
+  </g>
+
+  <!-- Stage 1: card-1 front -->
+  <g class="stage stage-1">
+    <g class="slot s4 d1" filter="url(#sh-back)"><use href="#card-0"/></g>
+    <g class="slot s3 d1" filter="url(#sh-back)"><use href="#card-4"/></g>
+    <g class="slot s2 d1" filter="url(#sh-back)"><use href="#card-3"/></g>
+    <g class="slot s1 d1" filter="url(#sh-back)"><use href="#card-2"/></g>
+    <g class="slot s0 d1" filter="url(#sh-0)"><use href="#card-1"/></g>
+  </g>
+
+  <!-- Stage 2: card-2 front -->
+  <g class="stage stage-2">
+    <g class="slot s4 d2" filter="url(#sh-back)"><use href="#card-1"/></g>
+    <g class="slot s3 d2" filter="url(#sh-back)"><use href="#card-0"/></g>
+    <g class="slot s2 d2" filter="url(#sh-back)"><use href="#card-4"/></g>
+    <g class="slot s1 d2" filter="url(#sh-back)"><use href="#card-3"/></g>
+    <g class="slot s0 d2" filter="url(#sh-0)"><use href="#card-2"/></g>
+  </g>
+
+  <!-- Stage 3: card-3 front -->
+  <g class="stage stage-3">
+    <g class="slot s4 d3" filter="url(#sh-back)"><use href="#card-2"/></g>
+    <g class="slot s3 d3" filter="url(#sh-back)"><use href="#card-1"/></g>
+    <g class="slot s2 d3" filter="url(#sh-back)"><use href="#card-0"/></g>
+    <g class="slot s1 d3" filter="url(#sh-back)"><use href="#card-4"/></g>
+    <g class="slot s0 d3" filter="url(#sh-0)"><use href="#card-3"/></g>
+  </g>
+
+  <!-- Stage 4: card-4 front -->
+  <g class="stage stage-4">
+    <g class="slot s4 d4" filter="url(#sh-back)"><use href="#card-3"/></g>
+    <g class="slot s3 d4" filter="url(#sh-back)"><use href="#card-2"/></g>
+    <g class="slot s2 d4" filter="url(#sh-back)"><use href="#card-1"/></g>
+    <g class="slot s1 d4" filter="url(#sh-back)"><use href="#card-0"/></g>
+    <g class="slot s0 d4" filter="url(#sh-0)"><use href="#card-4"/></g>
+  </g>
+
+  <!-- Pagination indicator -->
+  <circle class="dot dot-0" cx="408" cy="366" r="3.5"/>
+  <circle class="dot dot-1" cx="424" cy="366" r="3.5"/>
+  <circle class="dot dot-2" cx="440" cy="366" r="3.5"/>
+  <circle class="dot dot-3" cx="456" cy="366" r="3.5"/>
+  <circle class="dot dot-4" cx="472" cy="366" r="3.5"/>
+</svg>
